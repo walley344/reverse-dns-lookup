@@ -27,3 +27,32 @@ PTR records are optional and do not prove ownership or identity. Response times 
 ## Technologies
 
 Python, dnspython, DNS PTR records.
+
+
+## Project Demonstration
+
+The following screenshots demonstrate the functionality
+of the Reverse DNS Lookup Tool, including IPv4 and IPv6
+reverse resolution, PTR record retrieval, TTL reporting,
+DNS response time measurement, input validation,
+and error handling.
+
+### IPv4 Reverse Lookup
+
+![IPv4 Lookup](./ipv4-lookup.png)
+
+### IPv6 Reverse Lookup
+
+![IPv6 Lookup](./ipv6-lookup.png)
+
+### Invalid IP Address Handling
+
+![Invalid IP](./invalid-ip.png)
+
+### Missing PTR Record Handling
+
+![Missing PTR](./missing-ptr.png)
+
+### Command-Line Interface
+
+![Help Menu](./help-menu2.png)
